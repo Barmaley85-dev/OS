@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+server/data/*.json
+!server/data/.gitkeep
+.claude/
+run-server.cmd
+run-client.cmd
